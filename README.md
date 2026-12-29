@@ -91,7 +91,7 @@ what (with ports). The reasoning core (`vllm` + `gateway`) sits on an `internal`
 route to the internet; the only door out is the default-deny `egress-proxy` (allows only
 `*.elevenlabs.io`, everything else 403). (GitHub can't render
 HTML in a README, so the image above is a static preview of it; or view the HTML live via
-[htmlpreview](https://htmlpreview.github.io/?https://github.com/pedroandreou/Codeborough/blob/main/docs/architecture.html)
+[htmlpreview](https://htmlpreview.github.io/?https://github.com/pedroandreou/codeborough/blob/main/docs/architecture.html)
 when the repo is public.)
 
 **Flow.** Every turn runs on a **spine that never leaves the box:** ① the browser hits only the
